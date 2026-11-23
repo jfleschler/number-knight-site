@@ -1,0 +1,9 @@
+# Number Knight website
+
+Landing, support and privacy pages for Number Knight, the paper-craft math dungeon crawler for iPad.
+
+Published at https://jfleschler.github.io/number-knight-site/ with GitHub Pages from the root of `main`. This repository holds only the public website; the game source is kept separately.
+
+Static HTML and CSS with system fonts. No build step, analytics or third-party scripts. Preview with `python3 -m http.server 8080`.
+
+© 2026 Jonathan Fleschler. Game artwork and site content are all rights reserved.
